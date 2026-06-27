@@ -1,0 +1,571 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f5f5f5;
+}
+
+.tab-btn {
+  text-decoration: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  color: #64748b;
+  transition: 0.25s;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.tab-btn:hover {
+  background: #90beff;
+  color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.app {
+  min-height: 100vh;
+  background: #f5f5f5;
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
+
+.app.dark {
+  background: #111827;
+  color: #e5e7eb;
+}
+
+.app.dark .exercise-card {
+  background: #1f2937;
+  border-color: #374151;
+  color: #e5e7eb;
+}
+
+.app.dark .info-row {
+  border-color: #374151;
+}
+
+.app.dark .todo-item {
+  border-color: #374151;
+}
+
+.app.dark input {
+  background: #374151;
+  border-color: #4b5563;
+  color: #e5e7eb;
+}
+
+.app.dark .product-row,
+.app.dark .cart-row {
+  border-color: #374151;
+}
+
+.app.dark .student-table th,
+.app.dark .student-table td {
+  border-color: #374151;
+}
+
+.app.dark .score-input {
+  background: #374151;
+  border-color: #4b5563;
+  color: #e5e7eb;
+}
+
+.app-header {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.app.dark .app-header {
+  background: #1f2937;
+  border-color: #374151;
+}
+
+.header-inner {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 16px 20px 0;
+}
+
+.app-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111;
+}
+
+.app.dark .app-title {
+  color: #f9fafb;
+}
+
+.app-sub {
+  font-size: 12px;
+  color: #888;
+  margin: 2px 0 12px;
+}
+
+.tab-bar {
+  display: flex;
+  gap: 2px;
+  overflow-x: auto;
+}
+
+.tab-btn {
+  padding: 8px 14px;
+  font-size: 13px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  color: #555;
+  white-space: nowrap;
+  transition: all 0.15s;
+}
+
+.app.dark .tab-btn {
+  color: #9ca3af;
+}
+
+.tab-btn:hover {
+  color: #111;
+}
+
+.app.dark .tab-btn:hover {
+  color: #f9fafb;
+}
+
+.tab-btn.active {
+  color: #4f46e5;
+  border-bottom-color: #4f46e5;
+  font-weight: 500;
+}
+
+.app.dark .tab-btn.active {
+  color: #818cf8;
+  border-bottom-color: #818cf8;
+}
+
+.app-main {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+.exercise-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px 24px;
+}
+
+.exercise-title {
+  font-size: 17px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  background: #ede9fe;
+  color: #5b21b6;
+  border-radius: 6px;
+}
+
+.badge.gold {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.stat-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  flex: 1;
+  min-width: 100px;
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.app.dark .stat {
+  background: #374151;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-size: 26px;
+  font-weight: 600;
+  color: #111;
+}
+
+.app.dark .stat-value {
+  color: #f9fafb;
+}
+
+.stat-value.accent {
+  color: #4f46e5;
+}
+
+.stat-value.success {
+  color: #059669;
+}
+
+.stat-value.negative {
+  color: #dc2626;
+}
+
+.btn-row {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.15s;
+}
+
+.app.dark .btn {
+  background: #374151;
+  border-color: #4b5563;
+  color: #e5e7eb;
+}
+
+.btn:hover {
+  background: #f3f4f6;
+}
+
+.btn.success {
+  background: #d1fae5;
+  border-color: #6ee7b7;
+  color: #065f46;
+}
+
+.btn.success:hover {
+  background: #a7f3d0;
+}
+
+.btn.danger {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #991b1b;
+}
+
+.btn.danger:hover {
+  background: #fecaca;
+}
+
+.btn.accent {
+  background: #ede9fe;
+  border-color: #c4b5fd;
+  color: #5b21b6;
+}
+
+.btn.accent:hover {
+  background: #ddd6fe;
+}
+
+.btn-sm {
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btn-sm.success {
+  background: #d1fae5;
+  border-color: #6ee7b7;
+  color: #065f46;
+}
+
+.btn-sm.danger {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #991b1b;
+}
+
+.btn-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  color: #dc2626;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.btn-icon:hover {
+  background: #fee2e2;
+}
+
+input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #a5b4fc;
+  box-shadow: 0 0 0 3px rgba(165, 180, 252, 0.3);
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+}
+
+.input-row input {
+  flex: 1;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+.form-group label {
+  font-size: 12px;
+  color: #888;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.user-info {
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+}
+
+.app.dark .user-info {
+  background: #374151;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  font-size: 13px;
+  color: #888;
+}
+
+.info-value {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.stats-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.pill.success {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.pill.warning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.todo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #f0f0f0;
+}
+
+.app.dark .todo-item {
+  background: #374151;
+}
+
+.todo-item input[type='checkbox'] {
+  width: auto;
+  accent-color: #4f46e5;
+}
+
+.todo-title {
+  flex: 1;
+  font-size: 14px;
+}
+
+.todo-item.done .todo-title {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.section-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.product-row,
+.cart-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.product-name {
+  flex: 1;
+  font-size: 13px;
+}
+
+.product-name em {
+  color: #888;
+  font-style: normal;
+}
+
+.product-price {
+  font-size: 13px;
+  font-weight: 500;
+  color: #4f46e5;
+  min-width: 56px;
+  text-align: right;
+}
+
+.cart-summary {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 3px 0;
+}
+
+.summary-row.total {
+  font-size: 15px;
+  padding-top: 8px;
+  margin-top: 4px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.empty {
+  text-align: center;
+  color: #aaa;
+  font-size: 13px;
+  padding: 20px 0;
+}
+
+.theme-preview {
+    margin: 12px 0;
+}
+
+.theme-label {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.theme-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.light-box {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    color: #212529;
+}
+
+.exercise-card.theme-dark {
+  background-color: #111827;
+  color: #f9fafb;            
+}
+
+.theme-dark .exercise-title {
+  color: #ffffff;
+}
+
+.dark-box {
+    background: #1a1a2e;
+    border: 1px solid #374151;
+    color: #e5e7eb;
+}
+
+.theme-icon {
+    font-size: 20px;
+}
+
+.toggle-btn {
+    width: 100%;
+    margin-top: 8px;
+}
